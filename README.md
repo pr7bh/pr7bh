@@ -23,7 +23,7 @@
 |---|---|---|---|
 | **Syncora** | AI assistant that turns meetings and YouTube videos into transcripts, summaries and answers | React, FastAPI, Whisper, Gemini, RAG | [Live](https://syncora-by-prabh.vercel.app/) · [Frontend](https://github.com/pr7bh/syncora-frontend) · [Backend](https://github.com/pr7bh/syncora-backend) |
 | **GeoMind AI** | Agentic GIS platform for geospatial analysis with an AI research agent | Python, React, OpenLayers, LLMs | [Live](https://geo-mind-by-prabh.vercel.app/) · [Code](https://github.com/pr7bh/GeoMind-AI) |
-| **Overhead** | Live 3D flight tracker showing every plane above any city | JavaScript, MapLibre GL JS, ADS-B | [Live](https://overhead-by-prabh.vercel.app/) |
+| **Overhead** | Live 3D flight tracker showing every plane above any city | JavaScript, MapLibre GL JS, ADS-B | [Live](https://overhead-by-prabh.vercel.app/) · [Code](https://github.com/pr7bh/overhead) |
 | **SHOP.CO** | Fashion e-commerce store with collections, wishlist and cart | Next.js, TypeScript, Tailwind, Supabase | [Live](https://shop-by-prabh.vercel.app/) · [Code](https://github.com/pr7bh/shopco-ecommerce) |
 | **Singh Estate** | Full-stack real estate listings app with JWT auth | MERN, Redux Toolkit | [Live](https://singh-estate.vercel.app/) · [Code](https://github.com/pr7bh/real-estate) |
 | **Netflix Clone** | Full-stack Netflix clone: browse, search and watch trailers | MERN, Zustand, Tailwind | [Live](https://netflix-by-prabh.vercel.app/) · [Code](https://github.com/pr7bh/netflix-clone) |
